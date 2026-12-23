@@ -1,8 +1,12 @@
 // Interactive terminal dashboard for the calculator.
 // Full-screen TUI: arrow-key + mouse keypad navigation, live display, scrollable history.
-// Build: g++ -std=c++17 -o calculator_dashboard.exe _calculator_dashboard.cpp
+// Build (Windows): g++ -std=c++17 -o calculator_dashboard.exe _calculator_dashboard.cpp
+// The dashboard uses the Windows console API; on other platforms it
+// compiles to a small stub that explains this (see the #else at the end).
 
 #include "calculator_core.h"
+
+#ifdef _WIN32
 
 #include <conio.h>
 #include <windows.h>
@@ -507,3 +511,16 @@ int main() {
     std::cout << "Goodbye!" << std::endl;
     return 0;
 }
+
+#else // !_WIN32
+
+#include <iostream>
+
+int main() {
+    std::cout << "The calculator dashboard uses the Windows console API "
+                 "and only runs on Windows.\n"
+                 "The portable calculator in _calculator.cpp works everywhere.\n";
+    return 0;
+}
+
+#endif // _WIN32

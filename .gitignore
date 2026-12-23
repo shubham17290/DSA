@@ -115,5 +115,4 @@ tempCodeRunnerFile.cpp
 .kilocode/
 *.exe
 
-# Ignore all .vscode directories
-.vscode/
+# Shared .vscode config (tasks.json) is tracked; local state above stays ignored.

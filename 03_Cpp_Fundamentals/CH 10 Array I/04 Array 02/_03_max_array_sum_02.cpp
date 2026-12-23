@@ -1,9 +1,10 @@
 //  max subarray sum
+#include <climits>
 #include <iostream>
 using namespace std;
 void max_min_subarraysum(int *arr, int n) {
-    int maxSum = INT16_MIN;
-    int minSum = INT16_MAX;
+    int maxSum = INT_MIN;
+    int minSum = INT_MAX;
     for (int start = 0; start < n; start++) {
         int currSum = 0;                        // n times
         for (int end = start; end < n; end++) { // n times
