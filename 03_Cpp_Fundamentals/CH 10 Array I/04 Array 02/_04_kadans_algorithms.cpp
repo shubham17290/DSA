@@ -1,8 +1,9 @@
+#include <climits>
 #include <iostream>
 using namespace std;
 //  here is the kadan's algorithms concept
 void maxsubarraysum(int *arr, int n) {
-    int maxSum = INT16_MIN;
+    int maxSum = INT_MIN;
     int currSum = 0;
 
     for (int i = 0; i < n; i++) {

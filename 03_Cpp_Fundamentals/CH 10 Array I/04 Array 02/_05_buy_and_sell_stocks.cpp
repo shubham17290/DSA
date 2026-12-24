@@ -1,10 +1,11 @@
 //  a problem to solve : buy and sell stocks !
+#include <climits>
 #include <iostream>
 using namespace std;
 void maxprofit(int *prices, int n) {
     int bestBuy[100000];
 
-    bestBuy[0] = INT16_MAX;
+    bestBuy[0] = INT_MAX;
     cout << bestBuy[0] << " , ";
     //      O(N)
     for (int i = 1; i < n; i++) {
